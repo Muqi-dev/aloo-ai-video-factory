@@ -1,0 +1,10 @@
+{
+  "character_name": "Aloo",
+  "language": "Roman Urdu with English",
+  "duration_seconds": 35,
+  "width": 1080,
+  "height": 1920,
+  "fps": 25,
+  "daily_target": 3,
+  "auto_publish": false
+}
