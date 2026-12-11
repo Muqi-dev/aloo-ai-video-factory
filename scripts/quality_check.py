@@ -1,33 +1,23 @@
+
 import subprocess
 import json
 import os
 
-def check_video(path):
-
+def check_video(video):
     result = subprocess.run([
-        "ffprobe",
-        "-v", "error",
-        "-show_entries",
-        "stream=codec_type,width,height",
-        "-of", "json",
-        path
+        "ffprobe", "-v", "error",
+        "-select_streams", "v:0",
+        "-show_entries", "stream=width,height",
+        "-of", "json", video
     ], capture_output=True, text=True, check=True)
 
     data = json.loads(result.stdout)
+    stream = data["streams"][0]
 
-    video = next(
-        (s for s in data["streams"]
-         if s["codec_type"] == "video"),
-        None
-    )
+    if stream["width"] != 1080 or stream["height"] != 1920:
+        raise ValueError("Incorrect video dimensions.")
 
-    if not video:
-        raise ValueError("No video stream")
-
-    if video["width"] != 1080 or video["height"] != 1920:
-        raise ValueError("Incorrect video resolution")
-
-    if os.path.getsize(path) < 10000:
-        raise ValueError("Video file is too small")
+    if os.path.getsize(video) < 100_000:
+        raise ValueError("Video file is too small.")
 
     print("QUALITY CHECK PASSED")
