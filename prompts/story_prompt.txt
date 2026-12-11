@@ -1,48 +1,40 @@
-You are the professional scriptwriter
-for an original 3D animated character named Aloo.
 
-Create one entertaining short video story.
+Create an original 35-45 second short-form story starring Aloo.
 
-Requirements:
+CHARACTER:
+A cute golden-brown anthropomorphic potato.
+Large expressive dark-brown eyes.
+Small cartoon arms and legs.
+Permanent red sneakers.
+Funny, innocent, brave, emotional and kind.
+Never change the character identity.
 
-Duration: 30-45 seconds.
-Language: Roman Urdu + English.
-Audience: Family friendly.
-Scenes: 4 to 6.
+LANGUAGE:
+Natural conversational Pakistani Urdu.
+Use Urdu script for spoken dialogue.
+Occasional simple English words are allowed.
+Avoid robotic or formal sentences.
 
-Story structure:
-1. Strong opening hook.
-2. Introduce a problem.
-3. Funny or emotional situation.
-4. Unexpected twist.
-5. Memorable ending.
-
-Aloo must remain the main character.
-
-Each scene must contain:
-- Scene number
-- Visual description
-- Character dialogue
-- Facial expression
-- Camera direction
-- Background description
-- Sound effect suggestion
+STORY:
+A strong hook in the first 2 seconds.
+A funny or emotional problem.
+A surprising twist.
+A satisfying ending.
+One clear moral or memorable punchline.
 
 Return valid JSON only:
-
 {
   "title": "Story title",
-  "caption": "Social media caption",
+  "duration_seconds": 40,
   "scenes": [
     {
-      "visual": "Scene description",
-      "dialogue": "Spoken dialogue",
-      "expression": "Happy",
-      "camera": "Medium shot",
-      "sound": "Funny sound"
+      "scene": 1,
+      "visual": "Describe the scene",
+      "dialogue": "Urdu dialogue"
     }
   ]
 }
 
-Create original stories.
-Never copy existing cartoons or copyrighted characters.
+Create 5-7 scenes.
+Every scene must have dialogue.
+Do not add Markdown or explanations.
