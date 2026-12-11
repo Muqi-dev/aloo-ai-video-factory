@@ -1,0 +1,24 @@
+CHARACTER: ALOO
+VERSION: 1.0
+
+BODY: Golden brown oval potato
+EYES: Large dark brown
+ARMS: Small cartoon arms
+LEGS: Small cartoon legs
+SHOES: Red sneakers
+
+PERSONALITY:
+Funny
+Kind
+Innocent
+Brave
+Emotional
+
+VOICE:
+Friendly energetic male
+
+LANGUAGE:
+Urdu + English
+
+VISUAL CONSISTENCY:
+Never change the character's permanent identity.
